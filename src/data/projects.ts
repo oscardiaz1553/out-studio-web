@@ -56,7 +56,7 @@ const NEW_STORES: Project[] = [
   ['Daza Organic', 'https://dazaorganic.com'],
 ].map(
   ([name, url], i): Project => ({
-    number: String(i + 3).padStart(2, '0'),
+    number: String(i + 4).padStart(2, '0'),
     name,
     type: 'Web',
     status: 'launched',
@@ -69,16 +69,25 @@ const NEW_STORES: Project[] = [
 export const PROJECTS: Project[] = [
   {
     number: '01',
+    name: 'Idolos',
+    type: 'Web',
+    status: 'launched',
+    summary: 'Tienda Shopify de cuadros de colección en relieve, hechos a mano en Barranquilla.',
+    url: 'https://idoloscoleccion.com',
+    featured: true,
+    isNew: true,
+  },
+  {
+    number: '02',
     name: 'Diario Deportes',
     type: 'Web',
     status: 'launched',
     summary: 'Rediseño y desarrollo completo de un medio deportivo digital.',
     url: 'https://diariodeportes.com.co',
     featured: true,
-    isNew: true,
   },
   {
-    number: '02',
+    number: '03',
     name: 'BARCI',
     type: 'Web',
     status: 'launched',
